@@ -7,7 +7,7 @@ class Shot(CircleShape):
         super().__init__(x, y, SHOT_RADIUS)
 
     def draw(self, screen):
-        pygame.draw.circle(screen, "white", self.position, self.radius, LINE_WIDTH)
+        pygame.draw.circle(screen, "red", self.position, self.radius, LINE_WIDTH)
 
     def update(self, delta_time):
         self.position += self.velocity * delta_time
